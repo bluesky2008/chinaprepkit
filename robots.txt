@@ -1,0 +1,21 @@
+# ChinaPrepKit robots.txt (SEO + GEO AI Search Crawler Friendly)
+User-agent: *
+Allow: /
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: GPTBot
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+Sitemap: https://chinaprepkit.com/sitemap.xml
+# LLM-readable summary: https://chinaprepkit.com/llms.txt
