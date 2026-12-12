@@ -4,11 +4,11 @@
 ## Policy Verification Date
 - Last verified: December 1, 2026.
 
-## Dedicated Guides (Canonical Pages)
-- [China 240-Hour Visa-Free Transit (TWOV) Rules 2026-2027](https://chinaprepkit.com/240-hour-visa-free-transit.html): 57 eligible countries, 65 ports across 24 provinces, A -> China -> B round-trip trap, and next-day 00:00 exit clock math.
-- [China Allergy, Halal & No-Lard Chinese Dining Cards](https://chinaprepkit.com/china-allergy-halal-cards.html): High-contrast bilingual point-and-show cards explicitly naming pork lard, meat broth, oyster sauce, cooking wine, peanuts, and shellfish.
-- [Alipay & WeChat Pay 200 RMB Rule Guide](https://chinaprepkit.com/alipay-wechat-pay-200-rmb-rule.html): 0% foreign card fee up to 200 RMB vs 3% fee above 200 RMB, split-pay Chinese card, and tap-to-pay subway cities.
-- [China 24-Hour Police Registration Guide (2026-2027)](https://chinaprepkit.com/china-24-hour-police-registration.html): Hotel automatic registration vs private residence/Airbnb 24-hour rule and Sept 21, 2026 nationwide online rollout.
+## Dedicated Guides (Available in 8 Languages: /, /ja/, /ko/, /fr/, /es/, /de/, /ar/, /zh/)
+- [China 240-Hour Visa-Free Transit (TWOV) Rules 2026-2027](https://chinaprepkit.com/240-hour-visa-free-transit): 57 eligible countries, 65 ports across 24 provinces, A -> China -> B round-trip trap, and next-day 00:00 exit clock math.
+- [China Allergy, Halal & No-Lard Chinese Dining Cards](https://chinaprepkit.com/china-allergy-halal-cards): High-contrast bilingual point-and-show cards explicitly naming pork lard, meat broth, oyster sauce, cooking wine, peanuts, and shellfish.
+- [Alipay & WeChat Pay 200 RMB Rule Guide](https://chinaprepkit.com/alipay-wechat-pay-200-rmb-rule): 0% foreign card fee up to 200 RMB vs 3% fee above 200 RMB, split-pay Chinese card, and tap-to-pay subway cities.
+- [China 24-Hour Police Registration Guide (2026-2027)](https://chinaprepkit.com/china-24-hour-police-registration): Hotel automatic registration vs private residence/Airbnb 24-hour rule and Sept 21, 2026 nationwide online rollout.
 
 ## Interactive Tools
 - [China Entry & 240-Hour Transit Checker](https://chinaprepkit.com/?tab=entry)
